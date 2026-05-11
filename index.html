@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Currículo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+
+    <nav id="navbar">
+        <ul>
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><button id="theme-toggle">Alternar Tema</button></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Meu Currículo</h1>
+    </header>
+
+    <!-- sobre -->
+    <section id="sobre" class="section">
+        <h2>Sobre Mim</h2>
+        <p>Gosto de montar e principalmente desmontar computadores, eletrônicos etc.</p>
+        <p>Gosto de estudar idiomas.</p>
+        <p>Gosto de matemática e estatística.</p>
+        <img src="imagens/1.png" alt="Sobre Mim" class="img-curriculo">
+    </section>
+
+    <!-- porfolio -->
+    <section id="portfolio" class="section">
+        <h2>Portfólio</h2>
+        <p>Esse é meu primeiro projeto 👍</p>
+        <img src="imagens/4.png" alt="Meu Portfólio" class="img-curriculo">
+    </section>
+
+    <!-- formacao -->
+    <section id="formacao" class="section">
+        <h2>Formação</h2>
+        <ul>
+            <li>Graduando em Ciência de Dados</li>
+            <li>Técnico em eletricista de redes</li>
+            <li>Assistente administrativo</li>
+        </ul>
+        <img src="imagens/3.png" alt="Minha Formação" class="img-curriculo">
+    </section>
+
+    <!-- contato -->
+    <section id="contato" class="section">
+        <h2>Contato</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea placeholder="Sua Mensagem" rows="4" style="padding: 10px; border-radius: 4px; border: 1px solid #ccc;"></textarea>
+            <button type="submit">Enviar Contato</button>
+        </form>
+
+        <div id="success-area" style="display:none;">
+            <p>Obrigado! Entraremos em contato em breve.</p>
+            <img src="imagens/2.png" alt="Sucesso no envio" class="img-curriculo">
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
